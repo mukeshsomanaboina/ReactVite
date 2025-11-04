@@ -1,0 +1,60 @@
+    COMPONENTS
+
+It is a core building block.
+we are combining all the components in a parent.
+
+    ==> Types of components:
+   1. Class Based components
+   2. Function based components
+
+1. Class Based components:
+         1. we should import React.
+         2. It follows inheritance where we are using the extends keyword.
+         3. we should use render method to run the JSX.
+         4. It follows the ES6 features.
+    syntax:
+           class componentName extends React.component{
+            constructor(){
+                super();
+            }
+            render(){
+                // code
+            }
+           }
+          export default component name 
+
+
+2. Function based components:
+      1. It is very easy compare to class based component.
+      2. we need to return the JSX to display the data.
+      3. In this we dont have a render method.
+      4. It doesnt have any life cycle methods.
+
+syntax:
+        let Componentname = () => {
+            return {
+                //code 
+            }
+        }
+        export default Componentname;
+
+
+1. we need to create a root component with the name of App.JSX
+2. we can call the component by 2 ways
+   i.paired
+   <ComponentName> </ComponentName>
+   ii.unpaired
+   <componentName/>
+3.You should import the component.
+
+
+---------------------###### STATE #########-------------------------------
+
+STATE:
+      It is a JS object.
+      It represents the current position/ situation of the component.
+      It will be handled inside the component.
+      It is mutable in nature.
+      It is used to hold and store the data.
+      It is storing null or an object.
+
