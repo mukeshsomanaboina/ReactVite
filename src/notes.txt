@@ -58,3 +58,23 @@ STATE:
       It is used to hold and store the data.
       It is storing null or an object.
 
+Hooks:
+
+    Hooks are used in the function based component.
+    Hooks always starts with "use".
+       Ex: useState(), useRef(), useContext()....
+
+Rules of Hooks:
+    We always need to use it at the top level.
+    We can use the hooks in the looping statements.
+    We should import the hooks.
+    we need to call the hooks inside the component only.
+
+
+PROPS:
+
+     It is known as property.
+     It is used to transfer the data from parent component to child component
+     It will return an object.
+     It is a unidirectional flow.
+     It is an immutable.

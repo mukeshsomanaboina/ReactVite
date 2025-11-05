@@ -4,13 +4,19 @@ import ClassComponent from "./Components/ClassComponent/ClassComponent";
 import FunctionComponent from "./Components/FunctionComponent/FunctionComponent";
 import App from "./App.jsx";
 import ClassState from "./Components/State/classState.jsx";
+import FunctionState from "./Components/State/functionState.jsx";
+import ClassProps from "./Components/Props/ClassProps.jsx";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <>
     {/* <ClassComponent /> */}
     {/* <FunctionComponent/> */}
     {/* <App/> */}
-    <ClassState/>
+    {/* <ClassState/> */}
+    {/* <FunctionState></FunctionState> */}
+    {/* <ClassProps></ClassProps> */}
+    <App/>
+
   </>
 );
 
